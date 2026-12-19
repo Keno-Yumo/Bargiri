@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">بارگیری</string>
+    <string name="title_activity_main">بارگیری</string>
+    <string name="package_name">ir.bargiri.app</string>
+    <string name="custom_url_scheme">ir.bargiri.app</string>
+</resources>
